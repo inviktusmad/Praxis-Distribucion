@@ -1,0 +1,33 @@
+name: Publicar el instalador
+on:
+  push:
+    branches: [main]
+    paths: [VERSION, NOVEDADES.md, "Praxis-*.dmg", "Praxis-*.dmg.sha256", ".github/workflows/publicar.yml"]
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: publicar-praxis
+  cancel-in-progress: false
+jobs:
+  release:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Validar y publicar
+        env:
+          GH_TOKEN: ${{ github.token }}
+        shell: bash
+        run: |
+          set -euo pipefail
+          read -r version < VERSION
+          [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+[a-z]?$ ]]
+          file="Praxis-$version.dmg"
+          sha256sum --check "$file.sha256"
+          if gh release view "v$version" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
+            exit 0
+          fi
+          gh release create "v$version" "$file" "$file.sha256" --repo "$GITHUB_REPOSITORY" \
+            --target "$GITHUB_SHA" --latest --title "PRAXIS $version" --notes-file NOVEDADES.md
