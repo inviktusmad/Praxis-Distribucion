@@ -1,7 +1,5 @@
-## PRAXIS 0.9.6 · Compilación 50
+## PRAXIS 0.9.6.1 · Compilación 51
 
-- En Hospital se distinguen mejor los encabezados de bloque y los códigos de planta, ahora más grandes y en negrita.
-- Praxis Engine muestra por separado el coste de partida, el del mismo reparto con los pesos elegidos y el de la propuesta optimizada. El desglose indica cuántos puntos cambian por los pacientes y por la movilidad.
-- La barra lateral deja entrever el fondo de la ventana con el efecto translúcido de macOS. Se mantiene opaca al reducir la transparencia o aumentar el contraste.
-
-Para instalar la actualización, cierra PRAXIS, abre el DMG y arrastra la aplicación a Aplicaciones.
+- En Ajustes → Buzón puedes comunicar un fallo, sugerir una mejora o pedir una función. Elige el apartado y revisa el borrador en tu aplicación de correo antes de enviarlo. Utiliza siempre ejemplos ficticios.
+- El icono conserva el diseño y añade espacio transparente alrededor del contorno.
+- El comprobador admite versiones con cuatro componentes. Desde la 0.9.6 o anteriores, descarga este DMG manualmente, cierra PRAXIS y arrastra la aplicación a Aplicaciones.

@@ -23,7 +23,7 @@ jobs:
         run: |
           set -euo pipefail
           read -r version < VERSION
-          [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+[a-z]?$ ]]
+          [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+(\.[0-9]+)?[a-z]?$ ]]
           file="Praxis-$version.dmg"
           sha256sum --check "$file.sha256"
           if gh release view "v$version" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
