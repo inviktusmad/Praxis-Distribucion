@@ -1,8 +1,6 @@
-## PRAXIS 0.9.7 · Compilación 53
+## PRAXIS 0.9.7a · Compilación 54
 
-- Praxis Intelligence se abre en un panel flotante con sugerencias, dictado, escritura y respuesta. Conserva la vista completa en la barra lateral.
-- La marca se anima dentro de la cabecera. Los informes integran los logotipos institucionales junto al título.
-- Buzón aparece debajo de Ajustes. Envía tu sugerencia mediante FormSubmit sin abrir Mail. Utiliza solo ejemplos ficticios.
-- A partir de esta edición, las próximas actualizaciones compatibles del canal oficial se podrán descargar, verificar e instalar desde PRAXIS. Guarda los cambios pendientes antes de reiniciar.
+- El icono de la aplicación y el nombre PRAXIS vuelven a la barra lateral. La animación de bienvenida se reproduce ahí mismo.
+- La barra superior muestra solo el monograma de PRAXIS, la P con la cruz.
 
-Para pasar de una versión anterior a la 0.9.7 utiliza el DMG. Arrastra PRAXIS a Aplicaciones con la app cerrada. El ZIP y su firma se destinan al actualizador.
+Desde la 0.9.7, guarda los cambios pendientes y pulsa «Instalar y reiniciar». Para instalar por primera vez o actualizar desde versiones anteriores, utiliza el DMG.
