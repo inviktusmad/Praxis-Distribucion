@@ -1,6 +1,7 @@
-## PRAXIS 0.9.7a · Compilación 54
+## PRAXIS 0.9.7b · Compilación 55
 
-- El icono de la aplicación y el nombre PRAXIS vuelven a la barra lateral. La animación de bienvenida se reproduce ahí mismo.
-- La barra superior muestra solo el monograma de PRAXIS, la P con la cruz.
+- Actualizar está en la barra lateral. La nueva versión queda visible debajo del botón aunque pospongas el aviso.
+- El instalador cierra el aviso antes de pedir el reinicio. Si otra ventana impide el cierre, devuelve el control y permite reintentarlo. La descarga y la verificación se pueden cancelar.
+- Estadísticas muestra los códigos de planta en una columna independiente y los totales a la derecha de cada barra.
 
-Desde la 0.9.7, guarda los cambios pendientes y pulsa «Instalar y reiniciar». Para instalar por primera vez o actualizar desde versiones anteriores, utiliza el DMG.
+Si tienes la 0.9.7 o la 0.9.7a, instala esta corrección con el DMG. Guarda los cambios, cierra PRAXIS y arrastra la aplicación a Aplicaciones. El nuevo instalador se utilizará para las próximas actualizaciones.
