@@ -1,7 +1,13 @@
-## PRAXIS 0.9.7c · Compilación 56
+## PRAXIS 0.9.7d · Compilación 57
 
-- El monograma de la cabecera se muestra sin el fondo de botón de Liquid Glass.
-- En la barra lateral se amplían el icono y el nombre, se ajusta el espacio alrededor de Ajustes y Buzón y se separan Actualizar y Tutorial.
-- En Pacientes, el carrusel permite filtrar el censo por episodios activos, pendientes, ectópicos, coberturas y asignaciones fijas.
+- Configuración inicial en Visión asistencial y Ajustes. Añade imágenes, PDF o tablas y revisa los datos de habitaciones, censo, equipo y turnos antes de guardar.
+- Lectura local en el Mac y separación opcional de columnas con Apple Intelligence. Comprueba los códigos y fechas con el documento original.
+- La cabecera lateral aprovecha su anchura y la animación comienza cuando la ventana está activa.
+- El Buzón incorpora la opción de donar con PayPal y Praxis Intelligence explica cómo procesa las consultas.
+- El aviso «Identificar servicio titular» abre la lista de camas pendientes en Visión asistencial.
+- En Hospital se puede identificar el servicio desde la ficha de la cama o revisar las pendientes de la planta en conjunto.
+- Selecciona solo las camas que pertenezcan al mismo servicio. PRAXIS comprueba el cupo de la planta y conserva los pacientes y sus facultativos.
+- La demostración guarda los cambios en su propio mapa. No hace falta regenerar el censo.
+- El DMG incluye dos pasos para la instalación y un acceso a Ajustes del Sistema para la primera apertura.
 
-Desde la 0.9.7b, guarda tus cambios y pulsa «Instalar y reiniciar». Para instalar por primera vez o actualizar desde la 0.9.7 o la 0.9.7a, utiliza el DMG.
+Guarda tus cambios antes de pulsar «Instalar y reiniciar».
