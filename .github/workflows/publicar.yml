@@ -26,8 +26,15 @@ jobs:
           [[ "$version" =~ ^[0-9]+\.[0-9]+\.[0-9]+(\.[0-9]+)?[a-z]?$ ]]
           file="Praxis-$version.dmg"
           sha256sum --check "$file.sha256"
+          package="Praxis-$version.zip"
+          assets=("$file" "$file.sha256")
+          if [[ -f "$package" || -f "$package.sig" ]]; then
+            test -s "$package"
+            test "$(wc -c < "$package.sig")" -eq 64
+            assets+=("$package" "$package.sig")
+          fi
           if gh release view "v$version" --repo "$GITHUB_REPOSITORY" >/dev/null 2>&1; then
             exit 0
           fi
-          gh release create "v$version" "$file" "$file.sha256" --repo "$GITHUB_REPOSITORY" \
+          gh release create "v$version" "${assets[@]}" --repo "$GITHUB_REPOSITORY" \
             --target "$GITHUB_SHA" --latest --title "PRAXIS $version" --notes-file NOVEDADES.md

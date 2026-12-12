@@ -1,5 +1,8 @@
-## PRAXIS 0.9.6a · Compilación 52
+## PRAXIS 0.9.7 · Compilación 53
 
-- En Ajustes → Buzón puedes comunicar un fallo, sugerir una mejora o pedir una función. Elige el apartado y revisa el borrador en tu aplicación de correo antes de enviarlo. Utiliza siempre ejemplos ficticios.
-- El icono conserva el diseño y añade espacio transparente alrededor del contorno.
-- Esta edición sustituye a la 0.9.6.1 para que las versiones 0.9.5 y 0.9.6 puedan detectar la actualización.
+- Praxis Intelligence se abre en un panel flotante con sugerencias, dictado, escritura y respuesta. Conserva la vista completa en la barra lateral.
+- La marca se anima dentro de la cabecera. Los informes integran los logotipos institucionales junto al título.
+- Buzón aparece debajo de Ajustes. Envía tu sugerencia mediante FormSubmit sin abrir Mail. Utiliza solo ejemplos ficticios.
+- A partir de esta edición, las próximas actualizaciones compatibles del canal oficial se podrán descargar, verificar e instalar desde PRAXIS. Guarda los cambios pendientes antes de reiniciar.
+
+Para pasar de una versión anterior a la 0.9.7 utiliza el DMG. Arrastra PRAXIS a Aplicaciones con la app cerrada. El ZIP y su firma se destinan al actualizador.
