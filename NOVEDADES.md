@@ -1,13 +1,10 @@
-## PRAXIS 0.9.7d · Compilación 57
+## PRAXIS 0.9.8 · Compilación 67
 
-- Configuración inicial en Visión asistencial y Ajustes. Añade imágenes, PDF o tablas y revisa los datos de habitaciones, censo, equipo y turnos antes de guardar.
-- Lectura local en el Mac y separación opcional de columnas con Apple Intelligence. Comprueba los códigos y fechas con el documento original.
-- La cabecera lateral aprovecha su anchura y la animación comienza cuando la ventana está activa.
-- El Buzón incorpora la opción de donar con PayPal y Praxis Intelligence explica cómo procesa las consultas.
-- El aviso «Identificar servicio titular» abre la lista de camas pendientes en Visión asistencial.
-- En Hospital se puede identificar el servicio desde la ficha de la cama o revisar las pendientes de la planta en conjunto.
-- Selecciona solo las camas que pertenezcan al mismo servicio. PRAXIS comprueba el cupo de la planta y conserva los pacientes y sus facultativos.
-- La demostración guarda los cambios en su propio mapa. No hace falta regenerar el censo.
-- El DMG incluye dos pasos para la instalación y un acceso a Ajustes del Sistema para la primera apertura.
+- Cuadrantes distingue las coberturas de jornada de los cambios definitivos de titular. Si cambia la disponibilidad, se revisa el reparto.
+- Hospital mantiene la misma orientación en las seis vistas. El censo distingue los episodios abiertos de los incluidos en el reparto.
+- Praxis Scheduler permite revisar la cobertura y simular ausencias. Praxis Engine incorpora el análisis de sensibilidad.
+- El configurador admite archivos e instrucciones de texto. Praxis Intelligence mejora las consultas de guardias y los traslados.
+- En Ajustes puedes configurar un PIN de 4 o 6 cifras y Touch ID en equipos compatibles.
+- Cada sección presenta sus novedades. Puedes volver a consultarlas desde Acciones.
 
-Guarda tus cambios antes de pulsar «Instalar y reiniciar».
+Para Mac con Apple Silicon y macOS 15 o posterior. Guarda los cambios y realiza una copia de seguridad antes de actualizar. La instalación automática verifica la firma de PRAXIS. Para instalar manualmente, abre el DMG y arrastra Praxis a Aplicaciones.
